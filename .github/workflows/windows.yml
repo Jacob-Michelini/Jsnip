@@ -1,0 +1,28 @@
+name: Windows build and tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Build and test Windows x64
+        shell: powershell
+        run: .\build.ps1 -FetchTools
+      - name: Upload tested executable
+        uses: actions/upload-artifact@v6
+        with:
+          name: Jsnip-windows-x64
+          path: Jsnip.exe
+          if-no-files-found: error

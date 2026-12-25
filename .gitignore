@@ -1,0 +1,8 @@
+/.tools/
+/build*/
+/dist/
+/.vs/
+/Jsnip.exe
+/.previous/
+/.neocodex-attachments/
+*.user
