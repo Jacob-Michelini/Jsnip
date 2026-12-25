@@ -1,12 +1,24 @@
 # Jsnip
 
-Capture a region with **F1**, mark it up in a tab, and copy or save it as JPEG or PNG. Jsnip is a portable app for 64-bit Windows 10 and 11.
+Jsnip is designed to be an **ultra-lightweight alternative to Windows Snipping Tool**. Press **F1** to capture a region, mark it up in a tab, then copy or save it as JPEG or PNG.
 
 **[Download Jsnip.exe](https://github.com/Jacob-Michelini/Jsnip/releases/latest/download/Jsnip.exe)** · [Release notes and checksum](https://github.com/Jacob-Michelini/Jsnip/releases/latest) · [Windows build and tests](https://github.com/Jacob-Michelini/Jsnip/actions/workflows/windows.yml)
 
-Run **Jsnip.exe** from a folder you want to keep it in. It starts in the notification area. No installer or extra files are needed.
+Run **Jsnip.exe** on 64-bit Windows 10 or 11. It starts in the notification area. The entire app fits in one **453.5 KiB** executable with no installer or extra files.
 
-![Jsnip editor with three tabs and a marked-up sample chart](assets/preview.png)
+![Jsnip 1.7.1 showing three tabs, the JPEG and PNG switch, and a sample chart marked with the red pen](assets/preview.png)
+
+## Size and resource use
+
+The Jsnip 1.7.1 executable was **82% smaller** than the Windows Snipping Tool executable on the same PC (453.5 KiB vs. 2.49 MiB for Snipping Tool 11.2610.26.0). This comparison covers only the two x64 executable files.
+
+| Jsnip 1.7.1 idle in the tray | Measured on Windows 11 |
+| --- | ---: |
+| Average RAM used exclusively by Jsnip (private working set) | **28.8 MiB** |
+| Average RAM including shared pages (total working set) | 48.9 MiB |
+| CPU time recorded over about a minute | 0 ms |
+
+These readings came from one session with the editor hidden, sampled once per second for 60 samples. Windows recorded no increase in process CPU time during that interval. Memory use varies with the size and number of open snips. For example, a 1920 × 1080 snip uses about 7.9 MiB for its pixels alone.
 
 ## Take a snip
 
